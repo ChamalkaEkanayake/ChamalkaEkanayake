@@ -65,7 +65,11 @@
 
 <div align="center">
 
-![Chamalka's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChamalkaEkanayake&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ChamalkaEkanayake&layout=compact&theme=tokyonight&hide_border=true)
+![Chamalka's GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ChamalkaEkanayake&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ChamalkaEkanayake&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ChamalkaEkanayake&theme=tokyonight&hide_border=true)
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ChamalkaEkanayake&theme=tokyo-night&hide_border=true)
 
 </div>
